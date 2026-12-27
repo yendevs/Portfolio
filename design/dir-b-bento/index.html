@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction B: Dark Bento | Jeoffrey Sherren Sarmiento</title>
+<style>
+:root{--bg:#111111;--c1:#171717;--c2:#1c1c1c;--line:#2a2a2a;--text:#f2f0ec;--dim:#a3a09a;--faint:#8e8b85;--gold:#c8914a;--gold2:#e0ab62;--live:#6bbf84;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+/* floating pill nav */
+nav{position:sticky;top:12px;z-index:5;margin:12px auto 0;max-width:1180px;padding:0 clamp(16px,4vw,32px)}
+.pill{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(23,23,23,.92);border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 20px}
+.brand{font-weight:600;font-size:15px}
+.brand i{color:var(--gold);font-style:normal}
+.links{display:flex;gap:22px;font-size:14px;color:var(--dim)}
+.btn{display:inline-block;border-radius:999px;padding:9px 18px;font-size:14px;font-weight:600;background:var(--gold);color:#111;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+@media(max-width:640px){.links{display:none}}
+/* hero bento */
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-top:14px}
+.cell{background:var(--c1);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px);overflow:hidden;position:relative}
+.h-main{grid-column:span 8;display:flex;flex-direction:column;justify-content:space-between;min-height:360px}
+.h-main h1{font-size:clamp(34px,6vw,76px);line-height:1.02;letter-spacing:-.03em;font-weight:600;overflow-wrap:break-word}
+.h-main h1 span{color:var(--gold)}
+.h-main p{color:var(--dim);max-width:520px;margin:18px 0 24px;font-size:clamp(16px,1.8vw,19px)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.h-side{grid-column:span 4;display:grid;gap:14px;grid-template-rows:1fr 1fr}
+.stat .big{font-size:clamp(34px,4vw,52px);font-weight:600;color:var(--gold2);letter-spacing:-.03em}
+.stat p{color:var(--dim);font-size:14px}
+.status{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--dim)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--live)}
+@media(max-width:860px){.h-main,.h-side{grid-column:1/-1}.h-side{grid-template-columns:1fr 1fr;grid-template-rows:auto}}
+@media(max-width:480px){.h-side{grid-template-columns:1fr}}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+h2.sec{font-size:clamp(26px,4vw,40px);letter-spacing:-.02em;font-weight:600;margin:64px 0 18px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+h2.sec small{font-size:13px;font-weight:400;color:var(--faint);font-family:var(--mono)}
+/* work bento */
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.card{background:var(--c1);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card .media{aspect-ratio:16/9;background:var(--c2);border-bottom:1px solid var(--line);overflow:hidden}
+.card .media img,.card .media svg{width:100%;height:100%;object-fit:cover}
+.card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:clamp(20px,2.4vw,26px);letter-spacing:-.015em;font-weight:600;overflow-wrap:break-word}
+.card p{color:var(--dim);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--mono);font-size:11px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--dim)}
+.chip.new{border-color:var(--gold);color:var(--gold2)}
+.chip.pend{border-style:dashed}
+.go{margin-top:auto;padding-top:6px;color:var(--gold2);font-size:14px}
+.s4{grid-column:span 4}.s3{grid-column:span 3}.s2{grid-column:span 2}.s6{grid-column:span 6}
+.s4 .media{aspect-ratio:21/9}
+@media(max-width:900px){.s4,.s3,.s2{grid-column:span 6}.s2.half,.s3.half{grid-column:span 3}}
+@media(max-width:620px){.s2.half,.s3.half{grid-column:span 6}}
+/* contact */
+.contact{margin-top:14px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.c-main{grid-column:span 8;background:var(--gold);color:#111;border-radius:20px;padding:clamp(24px,4vw,44px)}
+.c-main h2{font-size:clamp(30px,5vw,60px);line-height:1.02;letter-spacing:-.03em;font-weight:600}
+.c-main a.m{display:block;margin-top:20px;font-family:var(--mono);font-size:clamp(13px,3.4vw,17px);overflow-wrap:anywhere;font-weight:600}
+.c-side{grid-column:span 4;display:grid;gap:14px}
+.c-side a{display:flex;justify-content:space-between;align-items:center}
+@media(max-width:860px){.c-main,.c-side{grid-column:1/-1}}
+footer{padding:28px 0 40px;font-family:var(--mono);font-size:12px;color:var(--faint);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<nav id="top"><div class="pill">
+  <a class="brand" href="#top">J. Sarmiento<i>.</i></a>
+  <div class="links"><a href="#work">Work</a><a href="#contact">Contact</a></div>
+  <a class="btn" href="#contact">Hire me</a>
+</div></nav>
+
+<div class="wrap">
+<header class="hero">
+  <div class="cell h-main">
+    <div class="eyebrow">Freelance software developer</div>
+    <div>
+      <h1>Real-world problems, <span>practical</span> software.</h1>
+      <p>Clinic systems, payroll and ERP, e-commerce and business sites, designed and built end to end by one person.</p>
+      <div class="cta"><a class="btn" href="#work">View work</a><a class="btn ghost" href="#contact">Hire me</a></div>
+    </div>
+  </div>
+  <div class="h-side">
+    <div class="cell stat"><div class="big">6</div><p>Projects shown here, from enterprise systems to client sites.</p></div>
+    <div class="cell stat"><div class="status"><span class="dot"></span>Open to freelance work</div><p style="margin-top:12px">Flutter, Supabase, vanilla JS, Webflow.</p></div>
+  </div>
+</header>
+
+<h2 class="sec" id="work">Selected work <small>06 projects</small></h2>
+<main class="grid">
+  <article class="card s4">
+    <div class="media"><img src="../../assets/panels/pawcare-panel.jpg" alt="PawCare Pro dashboard" width="960" height="513"></div>
+    <div class="body">
+      <div class="chips"><span class="chip">Enterprise software</span><span class="chip">Flutter + Supabase</span><span class="chip">2025</span></div>
+      <h3>PawCare Pro</h3>
+      <p>Clinic management for veterinary practices: SOAP medical records with vaccine reminders, point-of-sale billing, confinement tracking and a client portal. Permissions enforced in the app and at the database, every edit audit logged.</p>
+      <a class="go" href="#">Read case study &rarr;</a>
+    </div>
+  </article>
+
+  <article class="card s2">
+    <div class="media"><svg viewBox="0 0 320 180" role="img" aria-label="Abstract ERP console mockup"><rect width="320" height="180" fill="#1c1c1c"/><rect width="56" height="180" fill="#222"/><rect x="10" y="14" width="34" height="6" fill="#c8914a"/><rect x="10" y="34" width="28" height="4" fill="#3a3a3a"/><rect x="10" y="48" width="32" height="4" fill="#3a3a3a"/><rect x="70" y="14" width="76" height="34" rx="4" fill="#262626"/><rect x="154" y="14" width="76" height="34" rx="4" fill="#262626"/><rect x="238" y="14" width="68" height="34" rx="4" fill="#262626"/><rect x="70" y="58" width="236" height="108" rx="4" fill="#262626"/><path d="M82 146 L120 120 L160 130 L200 94 L240 104 L294 74" fill="none" stroke="#c8914a" stroke-width="2"/></svg></div>
+    <div class="body">
+      <div class="chips"><span class="chip">Enterprise</span><span class="chip">Vanilla JS</span></div>
+      <h3>JERSA ERP</h3>
+      <p>HR, payroll, inventory and point-of-sale in one system, with payroll built on SSS, PhilHealth, Pag-IBIG and BIR tables.</p>
+      <a class="go" href="#">Read case study &rarr;</a>
+    </div>
+  </article>
+
+  <article class="card s2 half">
+    <div class="media"><img src="../../assets/thumbs/ib-thumb.jpg" alt="Infinite Beauty website"></div>
+    <div class="body">
+      <div class="chips"><span class="chip">E-commerce</span></div>
+      <h3>Infinite Beauty</h3>
+      <p>Catalog, cart and checkout for a beauty brand that previously could not take orders on its site.</p>
+      <a class="go" href="https://infinitebeautyraquel.com/">Visit site &rarr;</a>
+    </div>
+  </article>
+
+  <article class="card s2 half">
+    <div class="media"><svg viewBox="0 0 320 180" role="img" aria-label="Placeholder artwork"><rect width="320" height="180" fill="#1c1c1c"/><path d="M20 140 L80 100 L130 118 L190 60 L250 80 L300 30" fill="none" stroke="#c8914a" stroke-width="3"/></svg></div>
+    <div class="body">
+      <div class="chips"><span class="chip new">New</span><span class="chip">Website</span></div>
+      <h3>Primo Trading Club</h3>
+      <p>Website for Primo Trading Club. Blurb to be confirmed, the live site could not be read when this preview was made.</p>
+      <a class="go" href="https://primotradingclub.com">Visit site &rarr;</a>
+    </div>
+  </article>
+
+  <article class="card s2">
+    <div class="media"><svg viewBox="0 0 320 180" role="img" aria-label="Placeholder artwork"><rect width="320" height="180" fill="#1c1c1c"/><circle cx="230" cy="60" r="24" fill="none" stroke="#c8914a" stroke-width="3"/><rect x="30" y="100" width="80" height="50" fill="none" stroke="#3a3a3a" stroke-width="2"/><rect x="120" y="100" width="80" height="50" fill="none" stroke="#3a3a3a" stroke-width="2"/></svg></div>
+    <div class="body">
+      <div class="chips"><span class="chip new">New</span><span class="chip">Website</span></div>
+      <h3>Vitech Solar website</h3>
+      <p>Company website for Vitech Solar. Blurb to be confirmed, the live site could not be read when this preview was made.</p>
+      <a class="go" href="https://vitechsolar.com">Visit site &rarr;</a>
+    </div>
+  </article>
+
+  <article class="card s6">
+    <div class="body" style="flex-direction:row;flex-wrap:wrap;align-items:center;gap:14px 28px;justify-content:space-between">
+      <div style="min-width:0;flex:1 1 280px">
+        <div class="chips" style="margin-bottom:10px"><span class="chip new">New</span><span class="chip">CRM</span><span class="chip pend">Details pending</span></div>
+        <h3>Vitech Solar CRM</h3>
+        <p style="margin-top:8px">Customer relationship management system for Vitech Solar. Details pending. No public link.</p>
+      </div>
+    </div>
+  </article>
+</main>
+
+<section class="contact" id="contact" style="margin-top:64px">
+  <div class="c-main"><div class="eyebrow" style="color:#3a2a12">Contact</div><h2 style="margin-top:10px">Have a problem worth solving?</h2><a class="m" href="mailto:Jeoffreysherren01@gmail.com">Jeoffreysherren01@gmail.com</a></div>
+  <div class="c-side">
+    <a class="cell" href="mailto:Jeoffreysherren01@gmail.com"><span>Email</span><span>&rarr;</span></a>
+    <a class="cell" href="https://github.com/yendevs"><span>GitHub</span><span>&rarr;</span></a>
+    <a class="cell" href="https://www.linkedin.com/in/jeoffrey-sherren-sarmiento-540438352"><span>LinkedIn</span><span>&rarr;</span></a>
+  </div>
+</section>
+<footer><span>Jeoffrey Sherren Sarmiento</span><span>Design preview, direction B</span></footer>
+</div>
+</body>
+</html>
