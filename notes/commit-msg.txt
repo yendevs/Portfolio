@@ -1,0 +1,4 @@
+Rebuild portfolio in Vite + React + motion from Holo Glass preview
+
+Adds Vitech Solar CRM (SVG mock), Vitech Solar website and Primo Trading Club.
+Keeps About, Stack, Log, Engagements and Contact, restyled. Adds Pages deploy workflow (not pushed).
