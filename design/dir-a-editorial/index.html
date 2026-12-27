@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction A: Dark Editorial | Jeoffrey Sherren Sarmiento</title>
+<style>
+:root{--bg:#0e0e0d;--raise:#161615;--line:#262624;--text:#f2f0ec;--dim:#a8a59e;--faint:#807d77;--gold:#c8914a;--gold2:#e0ab62;
+--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+img,svg{max-width:100%;display:block}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+/* nav */
+nav{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(14,14,13,.94);z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font-family:var(--serif);font-size:18px}
+.brand b{color:var(--gold);font-weight:400}
+.links{display:flex;gap:28px;font-size:14px;color:var(--dim)}
+.btn{display:inline-block;border:1px solid var(--gold);color:var(--gold2);padding:10px 20px;font-size:14px;border-radius:2px;white-space:nowrap}
+.btn.fill{background:var(--gold);color:#111;font-weight:600}
+@media(max-width:700px){.links{display:none}}
+/* hero */
+.hero{padding:clamp(64px,12vw,150px) 0 clamp(48px,8vw,100px)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,9vw,128px);line-height:.98;letter-spacing:-.025em;margin:18px 0 28px;overflow-wrap:break-word}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{max-width:560px;font-size:clamp(17px,2vw,21px);color:var(--dim)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:64px;padding-top:20px;border-top:1px solid var(--line)}
+/* work index */
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:20px;margin-bottom:8px}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5vw,56px);letter-spacing:-.02em}
+.row{display:grid;grid-template-columns:56px 1fr minmax(0,380px);gap:clamp(16px,3vw,40px);padding:36px 0;border-top:1px solid var(--line);align-items:start}
+.row:first-of-type{border-top:0}
+.num{font-family:var(--serif);font-size:20px;color:var(--gold)}
+.row h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4vw,46px);line-height:1.05;letter-spacing:-.015em;margin-bottom:12px;overflow-wrap:break-word}
+.row p{color:var(--dim);max-width:560px;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);padding:4px 9px;color:var(--dim)}
+.tag.new{border-color:var(--gold);color:var(--gold2)}
+.tag.pend{border-style:dashed}
+.more{color:var(--gold2);font-size:14px;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.shot{aspect-ratio:16/10;background:var(--raise);border:1px solid var(--line);overflow:hidden}
+.shot img,.shot svg{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.row{grid-template-columns:1fr}.num{order:-1}}
+/* contact */
+.contact{margin-top:clamp(48px,8vw,100px);border-top:1px solid var(--gold);padding:clamp(48px,8vw,100px) 0}
+.contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,7vw,92px);line-height:1;letter-spacing:-.02em;overflow-wrap:break-word}
+.contact h2 em{color:var(--gold);font-style:italic}
+.contact .cta{margin-top:32px}
+.mail{display:block;margin-top:28px;font-family:var(--mono);font-size:clamp(13px,3.6vw,18px);color:var(--dim);overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav">
+  <a class="brand" href="#top">J. Sarmiento<b>.</b></a>
+  <div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  <a class="btn" href="#contact">Hire me</a>
+</div></nav>
+
+<header class="hero wrap" id="top">
+  <div class="mono">Freelance software developer / Philippines</div>
+  <h1>I turn real-world problems into <em>practical</em> software.</h1>
+  <p>Clinic systems, payroll and ERP, e-commerce and business sites, designed and built end to end by one person.</p>
+  <div class="cta"><a class="btn fill" href="#work">View work</a><a class="btn" href="#contact">Hire me</a></div>
+  <div class="facts mono"><span>Flutter + Supabase</span><span>Vanilla JS</span><span>Webflow</span><span>Design to delivery, solo</span></div>
+</header>
+
+<main class="wrap" id="work">
+  <div class="sec-head"><h2>Selected work</h2><span class="mono">06 projects</span></div>
+
+  <article class="row">
+    <div class="num">01</div>
+    <div>
+      <h3>PawCare Pro</h3>
+      <div class="tags"><span class="tag">Enterprise software</span><span class="tag">Flutter + Supabase</span><span class="tag">2025</span></div>
+      <p>A clinic management platform for veterinary practices: SOAP medical records with vaccine reminders, point-of-sale billing, confinement tracking and a client portal. Permissions are enforced in the app and again at the database, and every edit is audit logged.</p>
+      <p style="margin-top:14px"><a class="more" href="#">Read case study</a></p>
+    </div>
+    <div class="shot"><img src="../../assets/panels/pawcare-panel.jpg" alt="PawCare Pro dashboard" width="960" height="513"></div>
+  </article>
+
+  <article class="row">
+    <div class="num">02</div>
+    <div>
+      <h3>JERSA ERP</h3>
+      <div class="tags"><span class="tag">Enterprise software</span><span class="tag">Vanilla JS</span><span class="tag">Live</span></div>
+      <p>HR, payroll, inventory and point-of-sale for a trading company, in one system. The payroll engine uses SSS, PhilHealth, Pag-IBIG and BIR tables. Two interfaces: a dense admin console and a calm employee portal.</p>
+      <p style="margin-top:14px"><a class="more" href="#">Read case study</a></p>
+    </div>
+    <div class="shot"><svg viewBox="0 0 320 200" role="img" aria-label="Abstract ERP console mockup"><rect width="320" height="200" fill="#161615"/><rect x="0" y="0" width="60" height="200" fill="#1c1c1a"/><rect x="12" y="16" width="36" height="6" fill="#c8914a"/><rect x="12" y="36" width="30" height="4" fill="#33332f"/><rect x="12" y="50" width="34" height="4" fill="#33332f"/><rect x="12" y="64" width="26" height="4" fill="#33332f"/><rect x="76" y="16" width="70" height="40" fill="#1f1f1d" stroke="#2a2a28"/><rect x="154" y="16" width="70" height="40" fill="#1f1f1d" stroke="#2a2a28"/><rect x="232" y="16" width="70" height="40" fill="#1f1f1d" stroke="#2a2a28"/><rect x="76" y="68" width="226" height="116" fill="#1f1f1d" stroke="#2a2a28"/><path d="M88 160 L128 130 L168 142 L208 100 L248 112 L290 84" fill="none" stroke="#c8914a" stroke-width="2"/></svg></div>
+  </article>
+
+  <article class="row">
+    <div class="num">03</div>
+    <div>
+      <h3>Infinite Beauty</h3>
+      <div class="tags"><span class="tag">E-commerce</span><span class="tag">Freelance</span><span class="tag">About 4 weeks</span></div>
+      <p>A rebuild for a beauty and self-care brand that could only show products and had no way to check out. Full catalog, cart and checkout, with mobile-first browsing built for repeat customers.</p>
+      <p style="margin-top:14px"><a class="more" href="https://infinitebeautyraquel.com/">Visit site</a></p>
+    </div>
+    <div class="shot"><img src="../../assets/thumbs/ib-thumb.jpg" alt="Infinite Beauty website"></div>
+  </article>
+
+  <article class="row">
+    <div class="num">04</div>
+    <div>
+      <h3>Primo Trading Club</h3>
+      <div class="tags"><span class="tag new">New</span><span class="tag">Website</span><span class="tag">primotradingclub.com</span></div>
+      <p>Website for Primo Trading Club. Blurb to be confirmed: the live site could not be read when this preview was made, so no claims are made about its content yet.</p>
+      <p style="margin-top:14px"><a class="more" href="https://primotradingclub.com">Visit site</a></p>
+    </div>
+    <div class="shot"><svg viewBox="0 0 320 200" role="img" aria-label="Placeholder artwork"><rect width="320" height="200" fill="#161615"/><path d="M20 150 L80 110 L130 128 L190 70 L250 90 L300 40" fill="none" stroke="#c8914a" stroke-width="3"/><rect x="20" y="170" width="120" height="6" fill="#2a2a28"/></svg></div>
+  </article>
+
+  <article class="row">
+    <div class="num">05</div>
+    <div>
+      <h3>Vitech Solar website</h3>
+      <div class="tags"><span class="tag new">New</span><span class="tag">Website</span><span class="tag">vitechsolar.com</span></div>
+      <p>Company website for Vitech Solar. Blurb to be confirmed: the live site could not be read when this preview was made, so no claims are made about its content yet.</p>
+      <p style="margin-top:14px"><a class="more" href="https://vitechsolar.com">Visit site</a></p>
+    </div>
+    <div class="shot"><svg viewBox="0 0 320 200" role="img" aria-label="Placeholder artwork"><rect width="320" height="200" fill="#161615"/><circle cx="240" cy="64" r="26" fill="none" stroke="#c8914a" stroke-width="3"/><rect x="30" y="110" width="80" height="50" fill="none" stroke="#33332f" stroke-width="2"/><rect x="120" y="110" width="80" height="50" fill="none" stroke="#33332f" stroke-width="2"/></svg></div>
+  </article>
+
+  <article class="row">
+    <div class="num">06</div>
+    <div>
+      <h3>Vitech Solar CRM</h3>
+      <div class="tags"><span class="tag new">New</span><span class="tag">CRM</span><span class="tag pend">Details pending</span></div>
+      <p>Customer relationship management system for Vitech Solar. Details pending. No public link.</p>
+    </div>
+    <div class="shot"><svg viewBox="0 0 320 200" role="img" aria-label="Placeholder artwork"><rect width="320" height="200" fill="#161615"/><rect x="24" y="24" width="272" height="20" fill="#1f1f1d"/><rect x="24" y="56" width="272" height="20" fill="#1f1f1d"/><rect x="24" y="88" width="272" height="20" fill="#1f1f1d"/><rect x="24" y="120" width="130" height="20" fill="#c8914a" opacity=".5"/></svg></div>
+  </article>
+</main>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="mono">Contact</div>
+  <h2 style="margin-top:14px">Have a problem worth <em>solving?</em></h2>
+  <div class="cta"><a class="btn fill" href="mailto:Jeoffreysherren01@gmail.com">Email me</a><a class="btn" href="https://github.com/yendevs">GitHub</a><a class="btn" href="https://www.linkedin.com/in/jeoffrey-sherren-sarmiento-540438352">LinkedIn</a></div>
+  <a class="mail" href="mailto:Jeoffreysherren01@gmail.com">Jeoffreysherren01@gmail.com</a>
+</div></section>
+<footer class="wrap mono" id="about"><span>Jeoffrey Sherren Sarmiento</span><span>Design preview, direction A</span></footer>
+</body>
+</html>
