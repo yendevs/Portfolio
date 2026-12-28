@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t">
+<title id="t">JS cyber icon</title>
+<defs>
+<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<g id="mk"><path d="M34 12 L60 0 L60 70 L34 86 L8 70 L8 54 L14 51 L34 63 Z"/><path d="M70 26 L94 40 L94 58 L70 46 Z"/><path d="M94 70 L94 92 L58 112 L36 100 L36 84 L60 96 Z"/></g>
+</defs>
+<path d="M64 4 L116 34 V94 L64 124 L12 94 V34 Z" fill="#0b0a1a" stroke="#19f3ff" stroke-width="2" filter="url(#gl)"/>
+<path d="M64 12 L108 38 V90 L64 116 L20 90 V38 Z" fill="none" stroke="#ff2fd0" stroke-width="1" stroke-dasharray="6 4" opacity=".7"/>
+<g transform="translate(17,8) scale(.9)" fill="none" stroke-width="3">
+ <use href="#mk" stroke="#ff2fd0" transform="translate(-2.5,0)" opacity=".85"/>
+ <use href="#mk" stroke="#19f3ff" transform="translate(2.5,0)" opacity=".85"/>
+ <use href="#mk" stroke="#ffb02e" filter="url(#gl)"/>
+</g>
+<g fill="#19f3ff"><circle cx="64" cy="4" r="3"/><circle cx="116" cy="94" r="3"/><circle cx="12" cy="34" r="3"/></g>
+</svg>

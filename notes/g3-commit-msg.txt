@@ -1,0 +1,11 @@
+G3 Sell redesign: services, pricing, contact, particles, New Year FX
+
+Port the approved G3 Sell preview (APR-36) into the Vite + React site.
+Client headline and Get a quote CTA, Services with PHP/USD toggle, four
+case studies plus more work, process, career track (incl. Vitech in-house
+IT), stack explorer, FAQ, contact form and channels, Hire me menu, Ctrl K
+palette, neon particle network, New Year 2027 countdown and fireworks
+(seasonal, FX toggle, #ny-test, reduced motion safe). Scroll reveal stays
+visible until its observer is armed.
+
+Claude-Session: https://claude.ai/code/session_01TeeM2NEPDMwvxB5A8VXm3B
