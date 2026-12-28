@@ -120,7 +120,7 @@ function Shots({ p, onZoom }) {
             <figure key={i} className={i === at ? "on" : ""} data-label={f.label}>
               {f.mock ? <CrmSvg /> : (
                 <button className="zoom" type="button" aria-label={`Enlarge ${p.title}${f.label ? " " + f.label : ""}`} onClick={() => onZoom(p, i)}>
-                  <img src={f.src} alt={f.alt} loading="lazy" />
+                  <img src={f.src} alt={f.alt} loading="lazy" decoding="async" />
                 </button>
               )}
             </figure>
