@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" role="img" aria-labelledby="t">
+<title id="t">Jeoffrey Sarmiento, cyber logo</title>
+<defs>
+<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<g id="mk"><path d="M34 12 L60 0 L60 70 L34 86 L8 70 L8 54 L14 51 L34 63 Z"/><path d="M70 26 L94 40 L94 58 L70 46 Z"/><path d="M94 70 L94 92 L58 112 L36 100 L36 84 L60 96 Z"/></g>
+</defs>
+<rect width="520" height="140" fill="#07070f"/>
+<g transform="translate(26,10)">
+ <g fill="none" stroke-width="2.4" stroke-linejoin="miter">
+  <use href="#mk" stroke="#ff2fd0" transform="translate(-3,0)" opacity=".85"/>
+  <use href="#mk" stroke="#19f3ff" transform="translate(3,0)" opacity=".85"/>
+  <use href="#mk" stroke="#ffb02e" filter="url(#gl)"/>
+ </g>
+ <g fill="#ffb02e" opacity=".16"><use href="#mk"/></g>
+ <g stroke="#19f3ff" stroke-width="1.4" fill="none" opacity=".9"><path d="M94 49 H108 L114 43 V20"/><path d="M8 62 H-2 L-8 68 V96"/><path d="M60 112 V122 H84"/></g>
+ <g fill="#07070f" stroke="#19f3ff" stroke-width="1.4"><circle cx="114" cy="18" r="3"/><circle cx="-8" cy="98" r="3"/><circle cx="86" cy="122" r="3"/></g>
+</g>
+<line x1="158" y1="26" x2="158" y2="114" stroke="#ffb02e" stroke-width="1.5" opacity=".7"/>
+<g font-family="Consolas,'Courier New',monospace" font-weight="700">
+ <text x="176" y="64" font-size="36" fill="#ff2fd0" opacity=".7" transform="translate(-2,0)" letter-spacing="2">JEOFFREY</text>
+ <text x="176" y="64" font-size="36" fill="#19f3ff" opacity=".7" transform="translate(2,0)" letter-spacing="2">JEOFFREY</text>
+ <text x="176" y="64" font-size="36" fill="#f4f6ff" letter-spacing="2">JEOFFREY</text>
+ <text x="176" y="102" font-size="36" fill="#ffb02e" letter-spacing="2" filter="url(#gl)">SARMIENTO</text>
+</g>
+<text x="177" y="126" font-family="Consolas,monospace" font-size="10" fill="#9fb0d6" letter-spacing="4">FULL-STACK // PH</text>
+</svg>
